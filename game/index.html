@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sundara Patrol — Dusk Archipelago Rescue</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="sky" width="1280" height="720" aria-label="Sundara Patrol flight game"></canvas>
+
+  <section id="titleCard" class="panel">
+    <p class="eyebrow">SUNDARA AIR RESCUE · SORTIE 07 · DUSK</p>
+    <h1>SUNDARA<br>PATROL</h1>
+    <p class="tagline">Thread eight golden rescue rings over the Ember Coast,
+      mind your fuel and the evening gusts, then put the twin-prop
+      <em>Arunika</em> down on the island strip before dark.</p>
+    <ul class="brief">
+      <li><b>8 rings</b> mark the safe channel through the archipelago</li>
+      <li><b>Fuel &amp; hull</b> turn every detour into a decision</li>
+      <li><b>Final approach</b> — slow, level, gear down, on the strip</li>
+    </ul>
+    <button id="startBtn" type="button">▶ &nbsp;START SORTIE</button>
+    <p class="keys">
+      <span><kbd>W</kbd>/<kbd>S</kbd> throttle</span>
+      <span><kbd>A</kbd><kbd>D</kbd> bank &amp; turn</span>
+      <span><kbd>↑</kbd><kbd>↓</kbd> pitch</span>
+      <span><kbd>Shift</kbd> boost</span>
+      <span><kbd>Space</kbd> flaps / brake</span>
+      <span><kbd>G</kbd> gear</span>
+      <span><kbd>C</kbd> camera</span>
+      <span><kbd>P</kbd> pause</span>
+      <span>mouse steers too</span>
+    </p>
+  </section>
+
+  <section id="endCard" class="panel hidden">
+    <p class="eyebrow" id="endEyebrow">SORTIE COMPLETE</p>
+    <h2 id="endTitle">Home before dark.</h2>
+    <p id="endText"></p>
+    <div id="endStats"></div>
+    <button id="againBtn" type="button">↻ &nbsp;FLY AGAIN</button>
+  </section>
+
+  <div id="toast" class="hidden"></div>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

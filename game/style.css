@@ -1,0 +1,38 @@
+/* Sundara Patrol — full-viewport stage, glass mission panels over the live scene. */
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: #10182e; overflow: hidden;
+  font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif; color: #fff7e8; }
+#stage { position: relative; width: 100vw; height: 100vh; }
+#sky { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+
+.panel { position: absolute; left: 4.5%; top: 50%; transform: translateY(-50%);
+  width: min(430px, 88vw); padding: 26px 30px 22px; border-radius: 18px;
+  background: linear-gradient(160deg, rgba(16,24,52,.86), rgba(64,28,54,.82));
+  border: 1px solid rgba(255,196,110,.55);
+  box-shadow: 0 24px 60px rgba(0,0,0,.5), inset 0 1px 0 rgba(255,255,255,.18);
+  backdrop-filter: blur(6px); }
+.panel h1 { margin: 4px 0 10px; font-size: 58px; line-height: .95; letter-spacing: 2px;
+  color: #ffd98a; text-shadow: 0 3px 0 #b3541e, 0 8px 22px rgba(0,0,0,.55); }
+.panel h2 { margin: 4px 0 10px; font-size: 38px; color: #ffd98a; }
+.eyebrow { margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 3px; color: #8fe3d4; }
+.tagline { font-size: 16px; line-height: 1.45; color: #ffeeda; }
+.brief { margin: 12px 0 18px; padding-left: 18px; line-height: 1.55; font-size: 14.5px; color: #ffe9c9; }
+.brief b { color: #ffd98a; }
+button { cursor: pointer; border: 0; border-radius: 999px; padding: 13px 26px;
+  font: 800 16px "Trebuchet MS", system-ui, sans-serif; letter-spacing: 1.5px; color: #40200a;
+  background: linear-gradient(180deg, #ffe29a, #ffb347 55%, #f08c2e);
+  box-shadow: 0 6px 18px rgba(240,140,46,.45), inset 0 1px 0 #fff8; }
+button:hover { filter: brightness(1.07); }
+.keys { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 16px 0 0; font-size: 12.5px; color: #cfe6ff; }
+kbd { background: #22304f; border: 1px solid #5b76a8; border-bottom-width: 3px; border-radius: 5px;
+  padding: 1px 6px; font: 700 11.5px ui-monospace, monospace; color: #fff; }
+.hidden { display: none !important; }
+#endStats { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 14px 0 18px; }
+#endStats div { background: rgba(255,255,255,.09); border: 1px solid rgba(255,217,138,.35);
+  border-radius: 10px; padding: 9px 12px; font-size: 13px; }
+#endStats b { display: block; font-size: 21px; color: #ffd98a; }
+#toast { position: absolute; left: 50%; top: 17%; transform: translateX(-50%);
+  padding: 10px 22px; border-radius: 999px; font-weight: 800; letter-spacing: 1px; font-size: 17px;
+  color: #2c1804; background: linear-gradient(180deg, #fff3c4, #ffc95e);
+  box-shadow: 0 10px 28px rgba(0,0,0,.45); pointer-events: none; }
+@media (max-width: 760px) { .panel h1 { font-size: 40px; } .panel { left: 4%; } }
